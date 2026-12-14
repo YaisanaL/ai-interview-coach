@@ -1,6 +1,6 @@
 # AI Interview Coach
 
-AI Interview Coach is a full-stack SaaS application that helps students and job seekers prepare for real interviews. Users upload a resume, choose a target role, complete an adaptive AI-driven mock interview, and receive a detailed, scored performance report — with history tracked over time.
+A full-stack SaaS application that helps students and job seekers prepare for real interviews. Users upload a resume, choose a target role, complete an adaptive AI-driven mock interview, and receive a detailed, scored performance report — with history tracked over time.
 
 ![Status](https://img.shields.io/badge/status-v1.0-6D5EF8) ![Node](https://img.shields.io/badge/node-%3E%3D18-22D3EE) ![License](https://img.shields.io/badge/license-MIT-8b93a7)
 
